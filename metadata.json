@@ -1,0 +1,8 @@
+{
+  "name": "Copy of HerVoice - Digital Literacy & Safety Companion",
+  "description": "A supportive, real-time voice conversational agent focused on digital literacy and combatting gender-based violence (GBV). Powered by Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
